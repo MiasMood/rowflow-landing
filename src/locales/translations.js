@@ -1,12 +1,12 @@
 export const translations = {
   fi: {
-    badge: "Neulesuunnittelun uusi työtila on rakenteilla",
+    badge: "Neulesuunnittelun uusi työtila on testikäytössä",
 
     heading:
-  "Moderni neulekaavioeditori\n neuleideoiden suunnitteluun.",
+      "Moderni neulekaavioeditori\n neuleideoiden suunnitteluun.",
 
     description:
-      "Suunnittele neulekaavioita Smart Numberingin, toistojen, Live Knit Preview’n ja muiden neulesuunnitteluun rakennettujen työkalujen avulla.",
+      "Suunnittele omia neulekaavioita, kokeile väriyhdistelmiä, esikatsele neulepintaa ja hyödynnä älykkäitä laskentatyökaluja. Helposti lähestyttävä suunnitteluympäristö niin harrastajille kuin ammattilaisille.",
 
     primaryButton: "Ilmoita, kun demo avautuu",
 
@@ -14,13 +14,13 @@ export const translations = {
   },
 
   en: {
-    badge: "A new workspace for knitwear design is in development",
+    badge: "A new workspace for knitwear design is now in beta testing",
 
     heading:
       "A modern knitting chart editor for your own knitting ideas.",
 
     description:
-      "Design knitting charts with Smart Numbering, repeats, Live Knit Preview and tools built for a smoother creative workflow.",
+      "Design your own knitting charts, explore colour combinations, preview knitted fabric and use smart calculation tools. An accessible design workspace for hobbyists and professionals alike.",
 
     primaryButton: "Notify me when the demo launches",
 

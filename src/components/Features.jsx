@@ -3,56 +3,50 @@ import { motion } from "framer-motion";
 export default function Features({
   language,
 }) {
-  const features =
+    const features =
     language === "fi"
       ? [
           {
-            title: "Muotoiltavat kaaviot",
+            title: "Suunnittele vapaasti",
             text:
-              "Rakenna kavennuksia, lisäyksiä ja no-stitch-alueita sisältäviä kaavioita selkeästi myös silloin, kun neuleen muoto muuttuu.",
+              "Luo kirjoneule-, palmikko- ja pitsikaavioita. Muotoile kaavioita, toista kuvioita ja hyödynnä monipuolisia piirtotyökaluja.",
           },
-
           {
-            title: "Smart Numbering",
+            title: "Näe ideasi neulepintana",
             text:
-              "Seuraa kerroksia ja silmukkamääriä numeroinnilla, joka huomioi lisäykset, kavennukset ja no-stitch-alueet.",
+              "Kokeile väriyhdistelmiä, tarkastele mallikertojen toistumista ja esikatsele suunnitelmaasi ennen neulomista.",
           },
-
           {
-            title: "Master Repeat",
+            title: "Vähemmän laskemista",
             text:
-              "Rakenna toistuvia kuvioita yhdestä master-kuviosta ja päivitä siihen perustuvia toistoja nopeasti.",
+              "Hyödynnä älykästä numerointia, neuletiheyteen perustuvaa neulelaskuria ja sarjontaa eri neulekokojen suunnittelussa.",
           },
-
           {
-            title: "Sujuva suunnittelutyötila",
+            title: "Oma suunnittelutyötilasi",
             text:
-              "Pidä symbolit, värit, paletit, projektit ja työkalut samassa selainpohjaisessa työtilassa.",
+              "Luo omia symboleita ja väripaletteja, järjestä projektisi kansioihin ja jatka suunnittelua eri laitteilla pilvitallennuksen avulla.",
           },
         ]
       : [
           {
-            title: "Shaped charts",
+            title: "Design freely",
             text:
-              "Build charts with increases, decreases and no-stitch areas while keeping changing garment shapes clear.",
+              "Create colourwork, cable and lace charts. Shape your charts, repeat motifs and explore versatile drawing tools.",
           },
-
           {
-            title: "Smart Numbering",
+            title: "See your ideas come to life",
             text:
-              "Follow rows and stitch counts with numbering that understands increases, decreases and no-stitch areas.",
+              "Explore colour combinations, preview pattern repeats and see your design as knitted fabric before you start knitting.",
           },
-
           {
-            title: "Master Repeat",
+            title: "Less manual calculation",
             text:
-              "Build repeating motifs from one master pattern and update linked repeats more efficiently.",
+              "Use smart numbering, gauge-based knitting calculations and size grading to design different garment sizes.",
           },
-
           {
-            title: "A smoother design workspace",
+            title: "Your personal design workspace",
             text:
-              "Keep symbols, colors, palettes, projects and design tools together in one browser-based workspace.",
+              "Create custom symbols and colour palettes, organise projects into folders and continue designing across devices with cloud storage.",
           },
         ];
 

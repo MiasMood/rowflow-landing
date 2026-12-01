@@ -22,10 +22,10 @@ export default function BetaSignup({ language }) {
             : "Get notified when the demo launches."}
         </h2>
 
-        <p>
+               <p>
           {language === "fi"
-            ? "Saat sähköpostin, kun Studio Rowflow’n julkinen demo on kokeiltavissa. Beta-testaus järjestetään erikseen kutsusta valitulle testaajaryhmälle."
-            : "Get an email when the public Studio Rowflow demo is ready to try. Beta testing will be handled separately with an invite-only tester group."}
+            ? "Studio Rowflow on parhaillaan suljetussa testikäytössä. Tilaa ilmoitus, niin saat sähköpostin, kun pääset itse kokeilemaan editoria."
+            : "Studio Rowflow is currently in closed beta testing. Sign up to receive an email when the editor is ready for you to try."}
         </p>
 
         <form
