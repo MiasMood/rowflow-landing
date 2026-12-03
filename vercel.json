@@ -1,3 +1,4 @@
+
 {
   "rewrites": [
     {
@@ -15,6 +16,14 @@
     {
       "source": "/account/:path*",
       "destination": "https://row-flow-editor.vercel.app/account/:path*"
+    },
+    {
+      "source": "/admin",
+      "destination": "https://row-flow-editor.vercel.app/admin"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "https://row-flow-editor.vercel.app/admin/:path*"
     }
   ]
 }
