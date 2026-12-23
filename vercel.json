@@ -2,6 +2,10 @@
 {
   "rewrites": [
     {
+      "source": "/reader",
+      "destination": "https://row-flow-editor.vercel.app/reader"
+    },
+    {
       "source": "/editor",
       "destination": "https://row-flow-editor.vercel.app/editor"
     },
