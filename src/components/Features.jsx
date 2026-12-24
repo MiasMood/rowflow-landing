@@ -1,103 +1,82 @@
-import { motion } from "framer-motion";
+export default function Features({ language }) {
+  const fi = language === "fi";
 
-export default function Features({
-  language,
-}) {
-    const features =
-    language === "fi"
-      ? [
-          {
-            title: "Suunnittele vapaasti",
-            text:
-              "Luo kirjoneule-, palmikko- ja pitsikaavioita. Muotoile kaavioita, toista kuvioita ja hyödynnä monipuolisia piirtotyökaluja.",
-          },
-          {
-            title: "Näe ideasi neulepintana",
-            text:
-              "Kokeile väriyhdistelmiä, tarkastele mallikertojen toistumista ja esikatsele suunnitelmaasi ennen neulomista.",
-          },
-          {
-            title: "Vähemmän laskemista",
-            text:
-              "Hyödynnä älykästä numerointia, neuletiheyteen perustuvaa neulelaskuria ja sarjontaa eri neulekokojen suunnittelussa.",
-          },
-          {
-            title: "Oma suunnittelutyötilasi",
-            text:
-              "Luo omia symboleita ja väripaletteja, järjestä projektisi kansioihin ja jatka suunnittelua eri laitteilla pilvitallennuksen avulla.",
-          },
-        ]
-      : [
-          {
-            title: "Design freely",
-            text:
-              "Create colourwork, cable and lace charts. Shape your charts, repeat motifs and explore versatile drawing tools.",
-          },
-          {
-            title: "See your ideas come to life",
-            text:
-              "Explore colour combinations, preview pattern repeats and see your design as knitted fabric before you start knitting.",
-          },
-          {
-            title: "Less manual calculation",
-            text:
-              "Use smart numbering, gauge-based knitting calculations and size grading to design different garment sizes.",
-          },
-          {
-            title: "Your personal design workspace",
-            text:
-              "Create custom symbols and colour palettes, organise projects into folders and continue designing across devices with cloud storage.",
-          },
-        ];
+  const features = fi
+    ? [
+        {
+          title: "Monipuolinen neulekaavioeditori",
+          description: "Suunnittele omia kirjoneule-, palmikko-, pitsi- ja pintaneulekaavioita. Voit muokata kaavion kokoa, mittasuhteita ja ruudukon ulkoasua. Älykäs numerointi huomioi myös muotoiltujen kaavioiden silmukkamäärät.",
+        },
+        {
+          title: "Neulesymbolit ja väripaletit",
+          description: "Hyödynnä laajaa neulesymbolikirjastoa, luo omia symboleita ja kokoa suunnitelmiisi sopivia väripaletteja.",
+        },
+        {
+          title: "Toistot ja Master Repeat",
+          description: "Monista suunnittelemasi kuvio helposti. Master Repeat -toiminnon avulla voit muokata alkuperäistä kuviota ja päivittää siihen liittyvät toistot samalla kertaa.",
+        },
+        {
+          title: "Oma projektikirjastosi",
+          description: "Järjestä suunnitelmasi kansioihin ja säilytä projektisi pilvessä. Voit jatkaa keskeneräisiä töitäsi eri laitteilla.",
+        },
+        {
+          title: "Smart Reader",
+          description: "Seuraa neulekaavioitasi kerros kerrallaan ja hyödynnä kaavion lukemista helpottavia työkaluja neuloessasi.",
+        },
+      ]
+    : [
+        {
+          title: "Versatile knitting chart editor",
+          description: "Design your own colourwork, cable, lace and textured knitting charts. Adjust chart dimensions, proportions and grid appearance. Smart numbering also accounts for stitch counts in shaped charts.",
+        },
+        {
+          title: "Knitting symbols and colour palettes",
+          description: "Explore an extensive knitting symbol library, create your own symbols and build colour palettes tailored to your designs.",
+        },
+        {
+          title: "Repeats and Master Repeat",
+          description: "Repeat your motifs effortlessly. With Master Repeat, you can edit the original motif and update its linked repeats at the same time.",
+        },
+        {
+          title: "Your own project library",
+          description: "Organise your designs into folders and store your projects in the cloud. Continue working on your projects across devices.",
+        },
+        {
+          title: "Smart Reader",
+          description: "Follow your knitting charts row by row and use helpful chart-reading tools while you knit.",
+        },
+      ];
 
   return (
-    <section className="features-section">
+    <section className="features-section" id="features">
       <div className="features-container">
-        <motion.div
-          className="features-header"
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-        >
+        <div className="features-header">
           <span className="section-label">
-            {language === "fi"
-              ? "Miksi Studio Rowflow?"
-              : "Why Studio Rowflow?"}
+            {fi ? "Ominaisuudet" : "Features"}
           </span>
 
           <h2>
-            {language === "fi"
-  ? "Suunnittele, kokeile ja viimeistele"
-  : "Design, preview and refine in one workspace."}
+            {fi
+              ? "Lisää työkaluja neulesuunnitteluun"
+              : "More tools for knitting design"}
           </h2>
 
           <p>
-            {language === "fi"
-              ? "Työkalut on rakennettu helpottamaan oikeita neulesuunnittelun tilanteita – ei vain ruutujen täyttämistä."
-              : "Tools designed around real knitting design workflows — not just filling cells in a grid."}
+            {fi
+              ? "Tutustu myös näihin Studio Rowflown ominaisuuksiin, jotka ovat parhaillaan suljetussa testikäytössä."
+              : "Explore more Studio Rowflow features currently in closed beta testing."}
           </p>
-        </motion.div>
+        </div>
 
         <div className="features-grid">
-          {features.map((feature, index) => (
-            <motion.div
+          {features.map((feature) => (
+            <article
               key={feature.title}
               className="feature-card"
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{
-                duration: 0.45,
-                delay: index * 0.08,
-              }}
-              viewport={{ once: true }}
             >
-              <div className="feature-glow"></div>
-
               <h3>{feature.title}</h3>
-
-              <p>{feature.text}</p>
-            </motion.div>
+              <p>{feature.description}</p>
+            </article>
           ))}
         </div>
       </div>

@@ -1,259 +1,130 @@
-import { motion } from "framer-motion";
+export default function FutureSection({ language }) {
+  const fi = language === "fi";
 
-export default function FutureSection({
-  language,
-}) {
-    const available =
-    language === "fi"
-      ? [
-          {
-            title: "Live Knit Preview – Neulenäkymä",
-            text:
-              "Näe kaaviosi neulepintana jo suunnitteluvaiheessa. Kokeile väriyhdistelmiä ja tarkastele kuvioiden toistumista vaaka- ja pystysuunnassa.",
-          },
-          {
-            title: "Smart Numbering – Älykäs numerointi",
-            text:
-              "Seuraa kerroksia ja silmukkamääriä numeroinnilla, joka huomioi kaavion muotoilun ja Ei silmukkaa -alueet.",
-          },
-          {
-            title: "Älykäs neulelaskuri ja sarjonta",
-            text:
-              "Laske neuleen mittoja oman neuletiheytesi perusteella ja suunnittele eri neulekokoja saman kaavion pohjalta.",
-          },
-          {
-            title: "Muotoiltavat kaaviot",
-            text:
-              "Suunnittele lisäyksiä ja kavennuksia sisältäviä kaavioita Ei silmukkaa -työkalun avulla. Mukauta ruudukon mittasuhteet omaan neuletiheyteesi.",
-          },
-          {
-            title: "Master Repeat",
-            text:
-              "Rakenna toistuvia kuvioita nopeammin ja päivitä toistot yhdestä master-kuviosta.",
-          },
-          {
-            title: "Omat symbolit ja värikirjastot",
-            text:
-              "Luo omia neulesymboleita, nimeä värejä ja symboleita, rakenna väripaletteja ja hyödynnä referenssikuvia suunnittelussa.",
-          },
-          {
-            title: "Smart Reader",
-            text:
-              "Seuraa kaaviota kerros kerrallaan neuloessasi ja keskity kulloinkin neulottavaan kerrokseen.",
-          },
-          {
-            title: "Pilvitallennus ja projektikirjasto",
-            text:
-              "Järjestä projektisi kansioihin ja jatka työskentelyä eri laitteilla. Oma suunnittelutyötilasi kulkee aina mukanasi.",
-          },
-          {
-            title: "PDF- ja PNG-vienti",
-            text:
-              "Vie suunnittelemasi kaaviot tulostettaviksi tai osaksi omia neuleohjeitasi.",
-          },
-        ]
-      : [
-          {
-            title: "Live Knit Preview",
-            text:
-              "See your chart as knitted fabric while you design. Explore colour combinations and preview horizontal and vertical pattern repeats.",
-          },
-          {
-            title: "Smart Numbering",
-            text:
-              "Follow rows and stitch counts with numbering that takes chart shaping and no-stitch areas into account.",
-          },
-          {
-            title: "Smart Knitting Calculator and Size Grading",
-            text:
-              "Calculate garment measurements based on your knitting gauge and design different sizes using the same chart.",
-          },
-          {
-            title: "Shaped Charts",
-            text:
-              "Design charts with increases and decreases using the no-stitch tool. Adjust grid proportions to match your knitting gauge.",
-          },
-          {
-            title: "Master Repeat",
-            text:
-              "Build repeating motifs faster and update repeated sections from one master pattern.",
-          },
-          {
-            title: "Custom Symbols and Colour Libraries",
-            text:
-              "Create custom knitting symbols, name colours and symbols, build colour palettes and use reference images in your designs.",
-          },
-          {
-            title: "Smart Reader",
-            text:
-              "Follow your chart row by row while knitting and focus on the row you are currently working on.",
-          },
-          {
-            title: "Cloud Storage and Project Library",
-            text:
-              "Organise your projects into folders and continue working across devices. Take your personal design workspace wherever you go.",
-          },
-          {
-            title: "PDF and PNG Export",
-            text:
-              "Export your charts for printing or include them in your own knitting patterns.",
-          },
-        ];
-
-  const upcoming =
-    language === "fi"
-      ? [
-          {
-            title: "Monipuolisemmat vientiominaisuudet",
-            text:
-              "Lisää tiedostomuotoja ja mahdollisuuksia mukauttaa kaavioiden, värien ja symboliselitteiden vientiä omiin tarpeisiin.",
-          },
-          {
-            title: "Kaavioiden tuonti",
-            text:
-              "Tavoitteena on mahdollistaa muilla ohjelmistoilla tehtyjen kaavioiden tuominen Studio Rowflowhun jatkosuunnittelua varten.",
-          },
-          {
-            title: "Neulenäkymän jatkokehitys",
-            text:
-              "Entistä monipuolisempi neulepinnan visualisointi, muotoillut neuleet sekä erilaisten neulepintojen esikatselu.",
-          },
-          {
-            title: "Kokonaisen neuleohjeen suunnittelu",
-            text:
-              "Tulevaisuudessa tavoitteena on yhdistää kaaviot, laskelmat, selitteet, tekstit ja neuleohjeen taitto samaan työtilaan.",
-          },
-          {
-            title: "Englanninkielinen editori",
-            text:
-              "Studio Rowflow kehitetään ensin suomeksi. Englanninkielinen käyttöliittymä on tulossa myöhemmin.",
-          },
-          {
-            title: "Julkinen demo",
-            text:
-              "Tutustu Studio Rowflown käyttöliittymään ja kokeile editorin toimintoja ilmaiseksi ja rajoitetusti omilla laitteillasi ennen ostopäätöstä.",
-          },
-          {
-            title: "Jatkuva kehitys",
-            text:
-              "Studio Rowflowta kehitetään aktiivisesti yhdessä testikäyttäjien kanssa, jotta työkalut vastaavat neulojien ja neulesuunnittelijoiden todellisiin tarpeisiin.",
-          },
-        ]
-      : [
-          {
-            title: "More Flexible Export Options",
-            text:
-              "More file formats and options to customise the export of charts, colours and symbol legends.",
-          },
-          {
-            title: "Chart Import",
-            text:
-              "The goal is to enable charts created in other software to be imported into Studio Rowflow for further design work.",
-          },
-          {
-            title: "Enhanced Knit Preview",
-            text:
-              "More versatile knitted fabric visualisation, shaped garments and previews of different stitch textures.",
-          },
-          {
-            title: "Complete Knitting Pattern Design",
-            text:
-              "The long-term goal is to bring charts, calculations, legends, written instructions and pattern layout into one workspace.",
-          },
-          {
-            title: "English Editor",
-            text:
-              "Studio Rowflow is initially being developed in Finnish. An English interface will follow.",
-          },
-          {
-            title: "Public Demo",
-            text:
-              "Explore the Studio Rowflow interface and try a limited selection of editor features for free on your own devices before purchasing.",
-          },
-          {
-            title: "Continuous Development",
-            text:
-              "Studio Rowflow is actively developed together with beta testers to support the real needs of knitters and knitting designers.",
-          },
-        ];
+  const versions = fi
+    ? [
+        {
+          name: "Demo",
+          subtitle: "Tutustu ilmaiseksi",
+          description: "Voit tutustua Studio Rowflown käyttöliittymään ja kokeilla editorin toimintoja ilmaiseksi ennen ostopäätöstä.",
+          items: [
+            "Tutustu editoriin omalla laitteellasi.",
+            "Kokeile suunnittelutyökaluja.",
+            "Tutustu Studio Rowflown mahdollisuuksiin.",
+          ],
+        },
+        {
+          name: "Pro",
+          subtitle: "Oma neulesuunnittelun työtilasi",
+          description: "Saat käyttöösi monipuoliset työkalut omien neulekaavioiden suunnitteluun, muokkaamiseen ja viimeistelyyn.",
+          items: [
+            "Monipuolinen neulekaavioeditori.",
+            "Älykkäät suunnittelu- ja laskentatyökalut.",
+            "Vientistudio.",
+            "Projektikirjasto ja pilvitallennus.",
+          ],
+        },
+        {
+          name: "Studio",
+          subtitle: "Suunnittelusta julkaisuun",
+          description: "Studio on suunniteltu sinulle, joka haluat suunnitella ja viimeistellä kokonaisia neuleohjeita samassa työtilassa.",
+          items: [
+            "Kaikki Pro-version ominaisuudet.",
+            "Entistä monipuolisempi Vientistudio.",
+            "Neuleohjeiden kirjoittaminen ja muokkaaminen.",
+            "Mahdollisuus lisätä testineulojia.",
+          ],
+        },
+      ]
+    : [
+        {
+          name: "Demo",
+          subtitle: "Explore for free",
+          description: "Explore the Studio Rowflow interface and try the editor's tools for free before deciding to purchase.",
+          items: [
+            "Explore the editor on your own device.",
+            "Try the design tools.",
+            "Discover what Studio Rowflow can offer.",
+          ],
+        },
+        {
+          name: "Pro",
+          subtitle: "Your knitting design workspace",
+          description: "Access versatile tools for designing, editing and finishing your own knitting charts.",
+          items: [
+            "Versatile knitting chart editor.",
+            "Smart design and calculation tools.",
+            "Export Studio.",
+            "Project library and cloud storage.",
+          ],
+        },
+        {
+          name: "Studio",
+          subtitle: "From design to publication",
+          description: "Studio is designed for you if you want to create and finish complete knitting patterns in one workspace.",
+          items: [
+            "All Pro features.",
+            "An enhanced Export Studio.",
+            "Knitting pattern writing and editing.",
+            "The ability to add test knitters.",
+          ],
+        },
+      ];
 
   return (
-    <section className="future-section">
+    <section className="future-section" id="versions">
       <div className="future-container">
-        <motion.div
-          className="future-header"
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          viewport={{ once: true }}
-        >
+        <div className="future-header">
           <span className="section-label">
-            {language === "fi"
-              ? "Työkalut suunnittelun tueksi"
-              : "Tools built for design"}
+            {fi ? "Tulossa" : "Coming soon"}
           </span>
 
           <h2>
-            {language === "fi"
-  ? "Monipuoliset työkalut neulesuunnitteluun."
-  : "Versatile tools for knitting design."}
+            {fi
+              ? "Löydä oma tapasi suunnitella"
+              : "Find your own way to design"}
           </h2>
 
           <p>
-            {language === "fi"
-  ? "Studio Rowflow yhdistää luovan suunnittelun, neulepinnan visualisoinnin ja älykkäät laskentatyökalut samaan työtilaan. Palvelua kehitetään jatkuvasti käyttäjäpalautteen perusteella."
-  : "Studio Rowflow brings creative design, knitted fabric visualisation and smart calculation tools together in one workspace. The service is continuously developed based on user feedback."}
+            {fi
+              ? "Studio Rowflow on parhaillaan suljetussa testikäytössä. Tulevaisuudessa voit valita omiin tarpeisiisi sopivan version. Neulekaavioeditori julkaistaan ensin suomeksi ja myöhemmin englanniksi."
+              : "Studio Rowflow is currently in closed beta testing. In the future, you will be able to choose the version that best suits your needs. The knitting chart editor will launch in Finnish first, followed by the English version."}
           </p>
+        </div>
 
-          <p className="future-device-note">
-            {language === "fi"
-  ? "Studio Rowflow toimii suoraan selaimessa ilman erillistä asennusta. Suunnittele tietokoneella tai tabletilla ja pidä kaaviosi mukana myös puhelimella. Pilvitallennuksen ansiosta voit jatkaa työskentelyä samalla käyttäjätilillä eri laitteilla."
-  : "Studio Rowflow runs directly in your browser without installation. Design on your computer or tablet and access your charts on your phone. Cloud storage lets you continue working across devices using the same account."}
-          </p>
-        </motion.div>
+        <div className="versions-grid">
+          {versions.map((version) => (
+            <article
+              key={version.name}
+              className={
+                version.name === "Demo"
+                  ? "version-card version-card-demo"
+                  : "version-card"
+              }
+            >
+              <span className="version-status">
+                {fi ? "Tulossa" : "Coming soon"}
+              </span>
 
-        <div className="future-columns">
-          <div className="future-column">
-            <div className="future-status available">
-              ✓
-              {language === "fi"
-  ? " Testikäytössä nyt"
-  : " Currently in beta testing"}
-            </div>
+              <h3>{version.name}</h3>
+              <h4>{version.subtitle}</h4>
+              <p>{version.description}</p>
 
-            <div className="future-grid">
-              {available.map((item) => (
-                <div
-                  key={item.title}
-                  className="future-card"
-                >
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+              <ul>
+                {version.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
 
-          <div className="future-column">
-            <div className="future-status upcoming">
-              ◌
-              {language === "fi"
-                ? " Kehitteillä"
-                : " In development"}
-            </div>
-
-            <div className="future-grid">
-              {upcoming.map((item) => (
-                <div
-                  key={item.title}
-                  className="future-card"
-                >
-                  <h3>{item.title}</h3>
-                  <p>{item.text}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+              {version.name === "Demo" && (
+                <a href="#waitlist" className="primary-button">
+                  {fi
+                    ? "Ilmoita, kun demo avautuu"
+                    : "Notify me when the demo launches"}
+                </a>
+              )}
+            </article>
+          ))}
         </div>
       </div>
     </section>

@@ -9,8 +9,8 @@ export default function Footer({
 
           <p>
             {language === "fi"
-              ? "Moderni neulekaavioeditori suunnittelijoille."
-              : "A modern knitting chart editor for designers."}
+              ? "Oma työtilasi neulesuunnitteluun – ideasta valmiiseen neuleohjeeseen."
+              : "Your knitting design workspace – from idea to finished pattern."}
           </p>
         </div>
 

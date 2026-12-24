@@ -5,6 +5,11 @@ import Features from "./components/Features.jsx";
 import FutureSection from "./components/FutureSection.jsx";
 import BetaSignup from "./components/BetaSignup.jsx";
 import Footer from "./components/Footer.jsx";
+import About from "./components/About.jsx";
+import ReaderSection from "./components/ReaderSection.jsx";
+import ExportSection from "./components/ExportSection.jsx";
+import GradingSection from "./components/GradingSection.jsx";
+import KnitPreviewSection from "./components/KnitPreviewSection.jsx";
 
 export default function App() {
   const [language, setLanguage] = useState("fi");
@@ -42,11 +47,18 @@ export default function App() {
         setLanguage={setLanguage}
       />
 
+      <BetaSignup language={language} />
+
+      <ReaderSection language={language} />
+      <ExportSection language={language} />
+      <GradingSection language={language} />
+      <KnitPreviewSection language={language} />
+
       <Features language={language} />
 
-      <FutureSection language={language} />
+      <About language={language} />
 
-      <BetaSignup language={language} />
+      <FutureSection language={language} />
 
       <Footer language={language} />
     </>

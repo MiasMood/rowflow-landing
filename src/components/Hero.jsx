@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import logo from "../assets/logo.png";
-import editorPreview from "../assets/editor-preview.png";
+import logo from "../assets/logo-purple.png";
+import editorPreview from "../assets/hero-chart-web.jpg";
 import { translations } from "../locales/translations";
 
 export default function Hero({
@@ -65,6 +65,11 @@ export default function Hero({
 </a>
 
           
+<a href="/reader" className="secondary-button">
+  {t.secondaryButton}
+</a>
+          </div>
+
 <div className="hero-socials">
   <a
     href="https://www.tiktok.com/@studio.rowflow"
@@ -83,7 +88,6 @@ export default function Hero({
   </a>
 
 </div>
-          </div>
         </motion.div>
 
         <motion.div

@@ -1,29 +1,18 @@
 export const translations = {
   fi: {
-    badge: "Neulesuunnittelun uusi työtila on testikäytössä",
-
-    heading:
-      "Moderni neulekaavioeditori\n neuleideoiden suunnitteluun.",
-
+    badge: "Neulesuunnittelun uusi työtila",
+    heading: "Neulekaavioeditori omien neuleideoidesi toteuttamiseen",
     description:
-      "Suunnittele omia neulekaavioita, kokeile väriyhdistelmiä, esikatsele neulepintaa ja hyödynnä älykkäitä laskentatyökaluja. Helposti lähestyttävä suunnitteluympäristö niin harrastajille kuin ammattilaisille.",
-
-    primaryButton: "Ilmoita, kun demo avautuu",
-
-    secondaryButton: "Katso kehitys",
+      "Studio Rowflow on suunniteltu sinulle, joka haluat suunnitella omia neulemalleja harrastuksena tai ammatiksesi. Voit luoda neulekaavioita, kokeilla värejä ja kuvioita, hyödyntää älykkäitä laskentatyökaluja ja viimeistellä suunnitelmasi monipuolisessa Vientistudiossa. Kaikki samassa työtilassa, suoraan selaimessasi.",
+    primaryButton: "Ilmoita, kun ilmainen demo avautuu",
+    secondaryButton: "Tutustu Readeriin",
   },
-
   en: {
-    badge: "A new workspace for knitwear design is now in beta testing",
-
-    heading:
-      "A modern knitting chart editor for your own knitting ideas.",
-
+    badge: "A new workspace for knitting design",
+    heading: "A knitting chart editor for bringing your ideas to life",
     description:
-      "Design your own knitting charts, explore colour combinations, preview knitted fabric and use smart calculation tools. An accessible design workspace for hobbyists and professionals alike.",
-
-    primaryButton: "Notify me when the demo launches",
-
-    secondaryButton: "See development",
+      "Studio Rowflow is designed for you, whether you create knitting patterns as a hobby or professionally. Create knitting charts, explore colours and motifs, use smart calculation tools and prepare your designs for publication in the versatile Export Studio. All in one workspace, directly in your browser.",
+    primaryButton: "Notify me when the free demo launches",
+    secondaryButton: "Explore Reader",
   },
 };

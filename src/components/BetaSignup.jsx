@@ -12,20 +12,26 @@ export default function BetaSignup({ language }) {
       >
         <span className="section-label">
           {language === "fi"
-            ? "Julkinen demo tulossa"
-            : "Public demo coming soon"}
+            ? "Ilmainen demo tulossa"
+            : "Free demo coming soon"}
         </span>
 
         <h2>
           {language === "fi"
-            ? "Tilaa ilmoitus, kun demo avautuu."
-            : "Get notified when the demo launches."}
+            ? "Haluatko päästä kokeilemaan Studio Rowflowta?"
+            : "Would you like to try Studio Rowflow?"}
         </h2>
 
                <p>
           {language === "fi"
-            ? "Studio Rowflow on parhaillaan suljetussa testikäytössä. Tilaa ilmoitus, niin saat sähköpostin, kun pääset itse kokeilemaan editoria."
-            : "Studio Rowflow is currently in closed beta testing. Sign up to receive an email when the editor is ready for you to try."}
+            ? "Tilaa ilmoitus, niin saat sähköpostin, kun ilmainen demo avautuu."
+            : "Sign up to receive an email when the free demo launches."}
+        </p>
+
+        <p className="beta-language-note">
+          {language === "fi"
+            ? "Neulekaavioeditori julkaistaan ensin suomeksi. Englanninkielinen versio julkaistaan myöhemmin."
+            : "The knitting chart editor will launch in Finnish first. The English version will be released at a later date."}
         </p>
 
         <form
@@ -45,8 +51,8 @@ export default function BetaSignup({ language }) {
             required
             placeholder={
               language === "fi"
-                ? "Sähköpostiosoite"
-                : "Email address"
+                ? "Sähköpostiosoitteesi"
+                : "Your email address"
             }
           />
 
@@ -58,8 +64,8 @@ export default function BetaSignup({ language }) {
 
           <button type="submit">
             {language === "fi"
-              ? "Ilmoita, kun demo avautuu"
-              : "Notify me when the demo launches"}
+              ? "Ilmoita minulle"
+              : "Notify me"}
           </button>
 
           <input
@@ -79,8 +85,8 @@ export default function BetaSignup({ language }) {
 
         <div className="beta-note">
           {language === "fi"
-            ? "Ei spämmäystä. Vain tärkeimmät päivitykset."
-            : "No spam. Only important updates."}
+            ? "Saat vain tärkeimmät Studio Rowflow -uutiset."
+            : "You'll only receive important Studio Rowflow updates."}
         </div>
       </motion.div>
     </section>
