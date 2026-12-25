@@ -9,7 +9,7 @@ export default function Features({ language }) {
         },
         {
           title: "Neulesymbolit ja väripaletit",
-          description: "Hyödynnä laajaa neulesymbolikirjastoa, luo omia symboleita ja kokoa suunnitelmiisi sopivia väripaletteja.",
+          description: "Hyödynnä neulesymbolikirjastoa, tallenna omat selitteesi ja lyhenteesi oletuksiksi ja kokoa suunnitelmiisi sopivia väripaletteja.",
         },
         {
           title: "Toistot ja Master Repeat",
@@ -29,9 +29,9 @@ export default function Features({ language }) {
           title: "Versatile knitting chart editor",
           description: "Design your own colourwork, cable, lace and textured knitting charts. Adjust chart dimensions, proportions and grid appearance. Smart numbering also accounts for stitch counts in shaped charts.",
         },
-        {
+               {
           title: "Knitting symbols and colour palettes",
-          description: "Explore an extensive knitting symbol library, create your own symbols and build colour palettes tailored to your designs.",
+          description: "Use the knitting symbol library, save your own descriptions and abbreviations as defaults, and build colour palettes for your designs.",
         },
         {
           title: "Repeats and Master Repeat",
