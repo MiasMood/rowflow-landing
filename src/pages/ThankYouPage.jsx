@@ -2,11 +2,32 @@ import { useEffect } from "react";
 import logo from "../assets/logo-purple.png";
 import "./Pages.css";
 
-export default function ThankYouPage() {
+const translations = {
+  fi: {
+    title: "Kiitos liittymisestä!",
+    message: "Olet nyt mukana Studio Rowflow'n sähköpostilistalla.",
+    description:
+      "Saat sähköpostitse tiedon, kun ilmainen demo avautuu, sekä tärkeimmät Studio Rowflow -uutiset.",
+    explore: "Tutustu Studio Rowflow'hun",
+    reader: "Avaa Smart Reader",
+  },
+  en: {
+    title: "Thank you for subscribing!",
+    message: "You're now on the Studio Rowflow mailing list.",
+    description:
+      "We'll email you when the free demo becomes available and keep you updated with the most important Studio Rowflow news.",
+    explore: "Explore Studio Rowflow",
+    reader: "Open Smart Reader",
+  },
+};
+
+export default function ThankYouPage({ language = "fi" }) {
+  const t = translations[language] || translations.fi;
+
   useEffect(() => {
-    document.documentElement.lang = "fi";
-    document.title = "Kiitos liittymisestä! | Studio Rowflow";
-  }, []);
+    document.documentElement.lang = language;
+    document.title = `${t.title} | Studio Rowflow`;
+  }, [language, t.title]);
 
   return (
     <main className="rowflow-thankyou-page">
@@ -23,24 +44,19 @@ export default function ThankYouPage() {
           ✓
         </div>
 
-        <h1>Kiitos liittymisestä! 💜</h1>
+        <h1>{t.title} 💜</h1>
 
-        <p>
-          Olet nyt mukana Studio Rowflow'n sähköpostilistalla.
-        </p>
+        <p>{t.message}</p>
 
-        <p>
-          Saat sähköpostitse tiedon, kun ilmainen demo
-          avautuu, sekä tärkeimmät Studio Rowflow -uutiset.
-        </p>
+        <p>{t.description}</p>
 
         <div className="rowflow-thankyou-actions">
           <a href="/" className="primary-button">
-            Tutustu Studio Rowflow'hun
+            {t.explore}
           </a>
 
           <a href="/reader" className="secondary-button">
-            Avaa Smart Reader
+            {t.reader}
           </a>
         </div>
 

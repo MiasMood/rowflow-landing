@@ -11,10 +11,12 @@ createRoot(document.getElementById("root")).render(
   <StrictMode>
     <>
       {pathname === "/kiitos" ? (
-        <ThankYouPage />
-      ) : (
-        <App />
-      )}
+  <ThankYouPage language="fi" />
+) : pathname === "/thank-you" ? (
+  <ThankYouPage language="en" />
+) : (
+  <App />
+)}
 
       <Analytics />
     </>
