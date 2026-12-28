@@ -1,4 +1,3 @@
-
 {
   "rewrites": [
     {
@@ -6,9 +5,9 @@
       "destination": "/index.html"
     },
     {
-  "source": "/thank-you",
-  "destination": "/index.html"
-},
+      "source": "/thank-you",
+      "destination": "/index.html"
+    },
     {
       "source": "/tietosuoja",
       "destination": "/index.html"
@@ -16,6 +15,10 @@
     {
       "source": "/reader",
       "destination": "https://row-flow-editor.vercel.app/reader"
+    },
+    {
+      "source": "/reader-promotion-knit.jpg",
+      "destination": "https://row-flow-editor.vercel.app/reader-promotion-knit.jpg"
     },
     {
       "source": "/editor",
