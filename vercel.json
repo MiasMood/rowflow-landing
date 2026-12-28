@@ -2,6 +2,14 @@
 {
   "rewrites": [
     {
+      "source": "/kiitos",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/tietosuoja",
+      "destination": "/index.html"
+    },
+    {
       "source": "/reader",
       "destination": "https://row-flow-editor.vercel.app/reader"
     },
