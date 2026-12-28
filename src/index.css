@@ -1132,3 +1132,29 @@ form[id] {
   line-height: 1.2;
 }
 
+/* Newsletter consent layout */
+.beta-form {
+  flex-wrap: wrap;
+}
+
+.beta-form input[type="email"] {
+  flex: 1;
+  min-width: 0;
+}
+
+.beta-form > label {
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.beta-form > label input[type="checkbox"] {
+  appearance: auto;
+  width: 16px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0;
+  flex: 0 0 16px;
+}
+

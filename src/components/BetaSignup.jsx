@@ -62,11 +62,43 @@ export default function BetaSignup({ language }) {
             value={language}
           />
 
-          <button type="submit">
+                  <button type="submit">
             {language === "fi"
               ? "Ilmoita minulle"
               : "Notify me"}
           </button>
+
+          <label
+            style={{
+              display: "flex",
+              alignItems: "flex-start",
+              gap: "8px",
+              flex: "0 0 100%",
+              fontSize: "13px",
+              lineHeight: "1.5",
+              textAlign: "left",
+            }}
+          >
+            <input
+              type="checkbox"
+              name="OPT_IN"
+              value="1"
+              required
+              style={{
+                width: "16px",
+                height: "16px",
+                flexShrink: 0,
+                marginTop: "2px",
+                accentColor: "#59477a",
+              }}
+            />
+
+            <span>
+              {language === "fi"
+                ? "Haluan saada sähköpostitse Studio Rowflown uutisia ja tietoa julkaisuista. Voin poistua sähköpostilistalta milloin tahansa."
+                : "I agree to receive Studio Rowflow news and release updates by email. I can unsubscribe at any time."}
+            </span>
+          </label>
 
           <input
             type="text"
